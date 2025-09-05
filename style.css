@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.bute {
+    padding: 25px;
+    background-color: #F1A900;
+    font-size: 22px;
+}
+
+select {
+    font-size: 20px;
+    background-color: black;
+    color: white;
+
+}
+
+.wait {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+
+img {
+    width: 56px;
+    height: 46px;
+}
+
+.navbar {
+    background-color: black;
+    padding: 10px;
+}
+
+.ota {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+.navbar3 {
+    background-color: black;
+    color: white;
+}
+
+.navbar2 {
+    height: 700px;
+    background-image: url("./image\ 5\ \(3\).png");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 64px;
+}
+
+button {
+    font-size: 40px;
+}
+
+.vaza:hover {
+    background-color: #F1A900;
+    color: black;
+    opacity: 0.5;
+}
+
+.haytek {
+    align-items: end;
+    padding: 20px;
+    margin-left: 45px;
+    gap: 82px;
+    align-items: center;
+
+}
+
+.secton4 {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+
+
+.navbar4 {
+    background-color: black;
+
+}
+
+
+.button1:hover {
+    background-color: black;
+    color: white;
+    justify-content: center;
+}
+
+button:hover {
+    background-color: #F1A900;
+    color: white;
+}
